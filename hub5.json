@@ -1,19 +1,19 @@
 {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lexwebb/virgin-hub-5-management-api/releases/download/v0.1.1/hub5_0.1.1_windows_amd64.zip",
+            "url": "https://github.com/lexwebb/virgin-hub-5-management-api/releases/download/v0.1.2/hub5_0.1.2_windows_amd64.zip",
             "bin": [
                 "hub5.exe"
             ],
-            "hash": "5f6e1461835a9c0090c4e98707a60ad90946ad6eb1e8ff2853bd194b11090d1f"
+            "hash": "f7b2468746755a87c0c59b469d314bcaef01b0c61d60a8958d29bc7f12b071c7"
         },
         "arm64": {
-            "url": "https://github.com/lexwebb/virgin-hub-5-management-api/releases/download/v0.1.1/hub5_0.1.1_windows_arm64.zip",
+            "url": "https://github.com/lexwebb/virgin-hub-5-management-api/releases/download/v0.1.2/hub5_0.1.2_windows_arm64.zip",
             "bin": [
                 "hub5.exe"
             ],
-            "hash": "19955f1853ffb84c8685ffc51b9270ae1dfbd6bba3a451b7c3d54b2a5700ab52"
+            "hash": "77e58e1f666c9cbfb68385f5d3af4eca6b3fa59170bce9df34a0dca08b89a476"
         }
     },
     "homepage": "https://github.com/lexwebb/virgin-hub-5-management-api",
