@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lexwebb/virgin-hub-5-management-api/releases/download/v0.1.1/hub5_0.1.1_windows_amd64.zip",
+            "bin": [
+                "hub5.exe"
+            ],
+            "hash": "5f6e1461835a9c0090c4e98707a60ad90946ad6eb1e8ff2853bd194b11090d1f"
+        },
+        "arm64": {
+            "url": "https://github.com/lexwebb/virgin-hub-5-management-api/releases/download/v0.1.1/hub5_0.1.1_windows_arm64.zip",
+            "bin": [
+                "hub5.exe"
+            ],
+            "hash": "19955f1853ffb84c8685ffc51b9270ae1dfbd6bba3a451b7c3d54b2a5700ab52"
+        }
+    },
+    "homepage": "https://github.com/lexwebb/virgin-hub-5-management-api",
+    "license": "MIT",
+    "description": "Unofficial CLI for the local Virgin Media Hub 5 management API"
+}
